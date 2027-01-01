@@ -1,6 +1,16 @@
 # Changelog
 
-## [v1.1.0](https://github.com/darkmavis1980/px-converter/compare/v1.0.0...v1.1.0)
+## [v1.1.1](https://github.com/darkmavis1980/px-converter/compare/v1.1.0...v1.1.1)
+
+### Merged
+
+- Feature/update package standards [`#32`](https://github.com/darkmavis1980/px-converter/pull/32)
+
+### Commits
+
+- chore: update dependencies to latest versions [`a8e6fe9`](https://github.com/darkmavis1980/px-converter/commit/a8e6fe9b7105288b076165cd3860ad3e0d7ac832)
+
+## [v1.1.0](https://github.com/darkmavis1980/px-converter/compare/v1.0.0...v1.1.0) - 2026-11-12
 
 ### Merged
 
